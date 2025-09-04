@@ -62,9 +62,3 @@ A platform for customers and service professionals to interact with each other w
 + The **Mark as Completed** feature allows the professionals to inform the customers about the completion of the service task.
 + The **Pay & Rate** feature allows the customers to pay the professionals after work completion and officially declare the completion of service tasks.
 
-
-> ### **Video**
-
-The link for the video is here.
-
-[**MAD II Project Video**](https://drive.google.com/file/d/1B_UU3UX-VT1QqVMcJd3yh6Tyt981FgKc/view?usp=drive_link)
